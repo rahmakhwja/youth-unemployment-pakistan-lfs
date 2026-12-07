@@ -1,0 +1,16 @@
+measure,group,period,value,unit,source
+unemployment rate change,Total,2020-21 to 2024-25,1.4,pp,own calculation from Table 9.5
+unemployment rate relative change,Total,2020-21 to 2024-25,12.6,percent,own calculation from Table 9.5
+participation rate change,Total,2020-21 to 2024-25,1.7,pp,own calculation from Table 3.15
+unemployment rate change,Male,2020-21 to 2024-25,2.3,pp,own calculation from Table 9.5
+unemployment rate relative change,Male,2020-21 to 2024-25,23.0,percent,own calculation from Table 9.5
+participation rate change,Male,2020-21 to 2024-25,1.0,pp,own calculation from Table 3.15
+unemployment rate change,Female,2020-21 to 2024-25,-1.2,pp,own calculation from Table 9.5
+unemployment rate relative change,Female,2020-21 to 2024-25,-8.3,percent,own calculation from Table 9.5
+participation rate change,Female,2020-21 to 2024-25,1.4,pp,own calculation from Table 3.15
+unemployment gap (female minus male),Female-Male,2020-21,4.4,pp,own calculation from Table 9.5
+participation gap (male minus female),Male-Female,2020-21,42.8,pp,own calculation from Table 3.15
+participation ratio (male / female),Male/Female,2020-21,3.0,ratio,own calculation from Table 3.15
+unemployment gap (female minus male),Female-Male,2024-25,0.9,pp,own calculation from Table 9.5
+participation gap (male minus female),Male-Female,2024-25,42.4,pp,own calculation from Table 3.15
+participation ratio (male / female),Male/Female,2024-25,2.8,ratio,own calculation from Table 3.15
