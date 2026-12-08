@@ -3,17 +3,26 @@
 # Youth Unemployment in Pakistan: Shifts and Gender Gaps (2020-21 vs. 2024-25)
 
 **Team Members:**
-* **Muhammad Sameed Khalid** — spokesperson
-* **Abdullah Kashif** — grp leader
-* **Khawaja Ayaan** 
-* **Rahma Khawaja** 
+* **Abdullah Kashif** — Team Lead
+* **Muhammad Sameed Khalid** — Spokesperson
+* **Khawaja Ayaan**
+* **Rahma Khawaja**
 
 **Institution:** Institute of Business Administration (IBA), Karachi  
 **Main Question:** How did youth (ages 15–24) unemployment in Pakistan change between LFS 2020-21 and LFS 2024-25, and are young men and women affected differently?
 
 ---
 
-## 1. Key Findings
+## 1. Team Contributions
+
+* **Abdullah Kashif (Team Lead):** Managed overall team coordination, cleaned and validated the PBS LFS 2024-25 microdata (`lfs_2024_25_cleaned.csv`), ran the 13th vs. 19th ICLS reconciliation checks, and built the Python analysis notebook (`analysis_notebook.ipynb`).
+* **Muhammad Sameed Khalid (Spokesperson):** Coordinated project scope alignment with the instructor, reviewed findings for accuracy, and led the group presentation delivery.
+* **Khawaja Ayaan:** Computed the group comparisons across survey rounds, generated the verified summary tables, and produced the final charts (`C1`–`C4`) for the poster.
+* **Rahma Khawaja:** Synthesized the key findings, drafted and finalized the six-box poster layout and text, checked all deliverables for scope and wording compliance, and compiled the `README.md` and submission repository.
+
+---
+
+## 2. Key Findings
 
 All published rates follow the **13th International Conference of Labour Statisticians (ICLS)** framework from the Pakistan Bureau of Statistics (PBS) *Labour Force Survey (LFS) 2024-25* (Table 9.5, p. 108; Table 3.15, p. 33).
 
@@ -38,7 +47,7 @@ All published rates follow the **13th International Conference of Labour Statist
 
 ---
 
-## 2. Source Notes & Data Limits
+## 3. Source Notes & Data Limits
 
 ### Primary Data Sources
 * **Published Statistical Tables:** Pakistan Bureau of Statistics (PBS), *Pakistan Labour Force Survey 2024-25 (Annual Report)*:
@@ -61,15 +70,15 @@ All published rates follow the **13th International Conference of Labour Statist
 
 ---
 
-## 3. Note on GenAI Use
+## 4. Note on GenAI Use
 
-Generative AI tools (**Claude** by Anthropic, **ChatGPT**, and **Gemini**) were used as assistive tools to explore the dataset, write and debug Python scripts (`analysis_notebook.ipynb`), verify percentage-point calculations against published PBS tables and review text for clarity.
+Generative AI tools (**Claude** by Anthropic, **ChatGPT**, and **Gemini**) were used strictly as assistive aids—to help structure Python scripts (`analysis_notebook.ipynb`)  and review text against project scope guidelines. Rather than relying on AI for answers, every output was treated as a draft requiring careful verification.
 
-All published statistics were manually verified against the official PBS *Labour Force Survey 2024-25* report, all code was executed and checked by the group, and every team member has reviewed and can explain all findings and visuals.
+All published statistics were manually cross-checked against the official PBS *Labour Force Survey 2024-25* report, every line of notebook output was inspected by the group, and every number on the poster traces back to a primary source.
 
 ---
 
-## 4. Repository Structure
+## 5. Repository Structure
 
 * `poster.pdf` / `poster.png` — Final six-box research poster.
 * `lfs_2024_25_cleaned.csv` — Cleaned PBS LFS 2024-25 person-level microdata used for sample verification.
@@ -77,4 +86,5 @@ All published statistics were manually verified against the official PBS *Labour
 * `sample_counts_youth` — Unweighted and weighted sample count verification table for youth aged 15–24.
 * `results_tables` — Computed summary tables comparing youth unemployment and participation rates across survey rounds and sex.
 * `published_tables_verified` — Verified benchmark figures extracted from PBS LFS 2024-25 (Tables 9.5 and 3.15).
-* `README.md` — Project overview, key findings, source notes, data limits, and GenAI disclosure.
+* `README.md` — Project overview, team contributions, key findings, source notes, data limits, and GenAI disclosure.
+
